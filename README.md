@@ -1,4 +1,4 @@
-# Minecraft Orbital Command
+# Orbital Cannon Command
 
 A collection of command-block cannons inspired by builds from Unstable SMP.
 
