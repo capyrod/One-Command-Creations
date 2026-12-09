@@ -22,6 +22,18 @@ The cannons are controlled with renamed fishing rods. Rename a fishing rod in an
 
 Each rod is single-use and will break after firing once. To fire again, rename a new fishing rod with the required name.
 
+## Important warning: Entity cleanup
+
+**Do not use `/kill @e` in a world containing these cannons.** This command kills every entity, including armor stands used by the Orbital Strike system. Removing those armor stands can break the cannon's mechanics; for example, Nuke Shot may spawn only one TNT instead of the full salvo.
+
+If you only want to remove dropped items, use a specific selector such as:
+
+```mcfunction
+/kill @e[type=item]
+```
+
+This targets dropped item entities only, but it will still remove all dropped items in the loaded area. For any other cleanup, use a narrowly targeted selector and make sure it does not include armor stands or entities used by the cannons.
+
 ## Installation
 
 1. Make a backup of your world.
