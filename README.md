@@ -30,6 +30,8 @@ If you only want to remove dropped items, use a specific selector such as:
 
 ```mcfunction
 /kill @e[type=item]
+/kill @e[type=!marker]
+/kill @e[type=!marker,type=!player]
 ```
 
 This targets dropped item entities only, but it will still remove all dropped items in the loaded area. For any other cleanup, use a narrowly targeted selector and make sure it does not include armor stands or entities used by the cannons.
