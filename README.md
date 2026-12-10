@@ -24,7 +24,7 @@ Each rod is single-use and will break after firing once. To fire again, rename a
 
 ## Important warning: Entity cleanup
 
-**Do not use `/kill @e` in a world containing these cannons.** This command kills every entity, including armor stands used by the Orbital Strike system. Removing those armor stands can break the cannon's mechanics; for example, Nuke Shot may spawn only one TNT instead of the full salvo.
+**Do not use `/kill @e` in a world containing these cannons.** This command kills every entity, including marker used by the Orbital Strike system. Removing those markers can break the cannon's mechanics; for example, Nuke Shot may spawn only one TNT instead of the full salvo.
 
 If you only want to remove dropped items, use a specific selector such as:
 
