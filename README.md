@@ -47,7 +47,7 @@ Click **GET MJOLNIR** to receive the hammer.
 | Left click | Lightning hit |
 | Attack while falling | Smash |
 
-**Resource pack:** put `Mjolnir_Pack.zip` in your `resourcepacks` folder and enable it.
+**Resource pack:** put `Mjolnir Pack.zip` in your `resourcepacks` folder and enable it.
 
 ## Do not
 
@@ -61,4 +61,4 @@ Big shots can lag weak devices.
 
 ## Credits
 
-Fan-made recreations inspired by the Orbital Strike Cannon mod and videos from Unstable SMP and FlameFrags. Not affiliated with Mojang or Microsoft.
+Fan-made recreations inspired by the Orbital Strike Cannon mod and videos from Unstable SMP, especially Wemmbuu's Orbital Strike Cannon, Spoke's Orbital Wither Skull Cannon, and FlameFrags' Orbital Wolf Cannon, no Parrot lol. Not affiliated with Mojang or Microsoft.
