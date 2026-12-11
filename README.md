@@ -61,4 +61,4 @@ Big shots can lag weak devices.
 
 ## Credits
 
-Fan-made recreations inspired by the Orbital Strike Cannon mod and videos from Unstable SMP, especially Wemmbuu's Orbital Strike Cannon, Spoke's Orbital Wither Skull Cannon, and FlameFrags' Orbital Wolf Cannon, no Parrot lol. Not affiliated with Mojang or Microsoft.
+Fan-made recreations inspired by the Orbital Strike Cannon mod and videos from Unstable SMP, especially Wemmbu's Orbital Strike Cannon, Spoke's Orbital Wither Skull Cannon, and FlameFrags' Orbital Wolf Cannon, no Parrot lol. Not affiliated with Mojang or Microsoft.
